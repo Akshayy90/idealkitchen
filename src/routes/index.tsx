@@ -4,7 +4,7 @@ import { MenuApp } from "@/components/MenuApp";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Ideal Kitchen — Pure Veg South Indian Menu" },
+      { title: "Ideal Kitchennnnn — Pure Veg South Indian Menu" },
       {
         name: "description",
         content:
