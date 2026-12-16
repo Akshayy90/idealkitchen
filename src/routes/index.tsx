@@ -8,7 +8,7 @@ export const Route = createFileRoute("/")({
       {
         name: "description",
         content:
-          "Scan, browse and order from Ideal Kitchen's pure vegetarian South Indian menu — dosas, idlies, tiffins, kids specials and combos.",
+          "Scan and order from Ideal Kitchen's pure vegetarian South Indian menu — dosas, idlies, tiffins, kids specials and combos.",
       },
       { property: "og:title", content: "Ideal Kitchen — Pure Veg Menu" },
       {
